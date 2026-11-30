@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yevgenyurenko.github.io/sitemap.xml
